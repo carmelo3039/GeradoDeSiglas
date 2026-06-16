@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <title>Exercício 06 - MDN</title>
+</head>
+
+<body>
+  <main class="card">
+    <header class="card__header">
+      <span class="badge">Exercício 06</span>
+      <h1 class="card__title">Gerador de Siglas</h1>
+      <p class="card__subtitle">
+        Extrai automaticamente as iniciais de cada palavra de um texto.
+      </p>
+    </header>
+
+    <section class="card__body">
+      <div class="field">
+        <label for="entrada" class="field__label">Texto base</label>
+        <input type="text" id="entrada" class="field__input" value="Mozilla Developer Network" placeholder="Digite as palavras..." autocomplete="off" />
+      </div>
+
+      <button id="gerar" class="btn">Gerar sigla</button>
+
+      <div class="result" id="resultBox">
+        <span class="result__label">Sigla gerada</span>
+        <output class="result__value" id="resultado">—</output>
+      </div>
+    </section>
+
+    <footer class="card__footer">
+      <small>Veja também o resultado no <strong>Console (F12)</strong>.</small>
+    </footer>
+  </main>
+  <script src="./assets/js/app.js"></script>
+</body>
+
+</html>
